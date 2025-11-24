@@ -36,4 +36,5 @@ export class AppModule {}
 //checke the container docker ps
 //start it docker start mongodb-latest
 //stop it docker stop mongodb-latest
-//the mongo connection mongodb://localhost:27018
+//the mongo connection mongodb://localhost:27018    
+// this is just for the commit seperatly 
